@@ -4,10 +4,9 @@
 
 
 ## Currently Interested In
-- Applied ML and computer vision
-- Systems programming
-- Developer tools and infrastructure
-- Emerging theoretical and applied computing research e.g quantum computing, edge and neuromorphic architectures, and large-scale distributed systems.
+- Applied ML
+- Software maintenance in the singularity
+- Emerging theoretical and applied computing research
 
 ## GitHub Activity
 
